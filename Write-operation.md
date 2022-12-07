@@ -1,6 +1,6 @@
-* Initial all the signals Psel=0 and Penable=0 ans Pwrite=0, it means by default it is in an idle state.  
-* At the first clock, when Psel=1, Pwrite=1 and Penable=0, it is called set up state and this state address and first data is available which is needed to transfer.  
-* At second clock, Psel=1, Pwrite=1,Penable=1, it is called access state. If the Pready=1, then first data is transferred in the same clock cycle of Pready =1.
-* As per protocol If the second data is not available then it comes back to an idle state and Psel=0, Penable=0.  
-   But if data is available then it comes back to the setup state and Psel= 1,Pwrite =1 and Penable=0.So the third clock cycle the state is setup state and 2nd data is available to transfer. At Fourth clock cycle state goes to access state and Psel=1,Pwrite =1 and Penable =1 and if Pready=1 the second data transfer at same cycle of Pready=1.  
+* Initially all the signals `psel`= 0 and `penable` = 0 ans `pwrite` = 0, it means by default it is in an idle state.  
+* At the first clock, when `psel` = 1,` pwrite`= 1 and `penable `= 0, it is called set up state and this state address and first data is available which is needed to transfer.  
+* At second clock, `psel`= 1, `pwrite`= 1,`penable` = 1, it is called access state. If the `pready`= 1, then first data is transferred in the same clock cycle of `pready` = 1.
+* As per protocol If the second data is not available then it comes back to an idle state and `psel` = 0, `penable`= 0.  
+   But if data is available then it comes back to the setup state and `psel `= 1,`pwrite` = 1 and `penable` = 0.So the third clock cycle the state is setup state and 2nd data is available to transfer. At Fourth clock cycle state goes to access state and `psel`= 1,`pwrite` = 1 and `penable` = 1 and if `pready` = 1 the second data transfer at same cycle of `pready` = 1.  
 * So for first data transfer we need 2 clock cycle but if continuous 2nd data is available the for 2nd data transfer we needed 1 clock cycle between 1st data to 2nd data 
