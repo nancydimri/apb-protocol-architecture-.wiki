@@ -1,8 +1,10 @@
-In a system on a-chip (SoC) design, Advanced Microcontroller Bus Architecture (AMBA) is used as an on-chip bus. The AMBA bus architecture consists of 
+In a System on Chip (SoC) design, Advanced Microcontroller Bus Architecture (AMBA) is used as an on-chip bus. The AMBA bus architecture consists of 
 three components - 
 1. Advanced High-Performance Bus (AHB)
 2. Advanced System Bus (ASB)
 3. Advanced Peripheral Bus (APB)  
+![WhatsApp Image 2022-12-07 at 11 14 24 AM](https://user-images.githubusercontent.com/110443268/206098961-eaa0b8f6-7952-4e6c-80f2-ceda046b55a9.jpg)  
+ **fig-1 Block diagram for AMBA architecture**   
 
 * AMBA AHB or ASB is a high-performance bus and has higher bandwidth. So, the components requiring higher bandwidth like High Bandwidth on-chip RAM, High-performance ARM processor, High Bandwidth Memory Interface and DMA bus master are connected to the AHB or ASB.  
 
