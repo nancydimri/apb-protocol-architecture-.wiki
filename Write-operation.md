@@ -1,4 +1,6 @@
 * Initial all the signals Psel=0 and Penable=0 ans Pwrite=0, it means by default it is in an idle state.  
-* At the first clock, when Psel=1, Pwrite=1 and Penable=0, it is called set up state and this state address and data is available which is needed to transfer.  
-* At second clock, Psel=1, Pwrite=1,Penable=1, it is called access state. If the Pready=1 the data is transferred to the same clock cycle.
-*  If the data is not available then it comes back to an idle state. But if data is available then it comes back to the setup state.    
+* At the first clock, when Psel=1, Pwrite=1 and Penable=0, it is called set up state and this state address and first data is available which is needed to transfer.  
+* At second clock, Psel=1, Pwrite=1,Penable=1, it is called access state. If the Pready=1, then first data is transferred in the same clock cycle of Pready =1.
+* As per protocol If the second data is not available then it comes back to an idle state and Psel=0, Penable=0.  
+   But if data is available then it comes back to the setup state and Psel= 1,Pwrite =1 and Penable=0.So the third clock cycle the state is setup state and 2nd data is available to transfer. At Fourth clock cycle state goes to access state and Psel=1,Pwrite =1 and Penable =1 and if Pready=1 the second data transfer at same cycle of Pready=1.  
+* So for first data transfer we need 2 clock cycle but if continuous 2nd data is available the for 2nd data transfer we needed 1 clock cycle between 1st data to 2nd data 
